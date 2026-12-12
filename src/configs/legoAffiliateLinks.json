@@ -396,12 +396,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 27.99,
+    "usdPrice": 0,
     "cadPrice": 34.99,
     "pieceCount": -1,
     "description": "LEGO® APXGP Team Race Car from F1® The Movie building set",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt9336738e7f69aaf6/77252_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392318356155419005548917&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fapxgp-team-race-car-from-f1-the-movie-77252",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666588742&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fapxgp-team-race-car-from-f1-the-movie-77252"
   },
   "Arcade Pinball Machine": {
@@ -511,7 +511,7 @@
   },
   "Aston Martin Aramco AMR25 F1 Car": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -587,17 +587,17 @@
   },
   "Audi Revolut F1 Team R26 Race Car": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 0,
+    "usdPrice": 27.99,
     "cadPrice": 34.99,
     "pieceCount": -1,
     "description": "LEGO® Audi Revolut F1® Team R26 Race Car Building Set",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt95522a33acfc96b9/blt480f8e3525715603-77259_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "",
+    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139237109456142087424292&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Faudi-revolut-f1-team-r26-race-car-77259",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666588757&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Faudi-revolut-f1-team-r26-race-car-77259"
   },
   "Audi Revolut R26 F1 Race Car": {
@@ -788,12 +788,12 @@
     "theme": "",
     "year": -1,
     "usdPrice": 199.99,
-    "cadPrice": 249.99,
+    "cadPrice": 0,
     "pieceCount": -1,
     "description": "Are you telling me you built a time machine?",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt55fbccadb7d66885/10300.png?format=jpg&fit=bounds&quality=80",
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392317375480618179660741&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fback-to-the-future-time-machine-10300",
-    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666379765&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fback-to-the-future-time-machine-10300"
+    "caProductLink": ""
   },
   "Batman & Robin Batmobile": {
     "mids": [
@@ -827,7 +827,7 @@
   },
   "Batman Logo": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
@@ -900,6 +900,21 @@
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.13923369266111884272312&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fbatmobile-tumbler-42239",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666588592&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fbatmobile-tumbler-42239"
   },
+  "Battery Box": {
+    "mids": [
+      36166
+    ],
+    "setNumber": "",
+    "theme": "",
+    "year": -1,
+    "usdPrice": 0,
+    "cadPrice": 44.99,
+    "pieceCount": -1,
+    "description": "Bring LEGO® Technic™ creations to life",
+    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blted1e0594bb34c2ef/88015.png?format=jpg&fit=bounds&quality=80",
+    "usProductLink": "",
+    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666395070&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fbattery-box-88015"
+  },
   "Battle at Drum Castle": {
     "mids": [
       13923
@@ -932,7 +947,7 @@
   },
   "Battle Bus": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -1082,18 +1097,18 @@
   },
   "Bluey's Beach & Family Car Trip": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
     "year": -1,
     "usdPrice": 29.99,
-    "cadPrice": 39.99,
+    "cadPrice": 0,
     "pieceCount": -1,
     "description": "Interactive beach toy with Bluey, Bingo and Mum",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt0a4271812c04aed9/11202_Prod.png?format=jpg&fit=bounds&quality=80",
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392311740831349406391537&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fblueys-beach-family-car-trip-11202",
-    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666526211&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fblueys-beach-family-car-trip-11202"
+    "caProductLink": ""
   },
   "Bluey's Family House": {
     "mids": [
@@ -1307,6 +1322,21 @@
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392316918812961074394289&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fbrick-like-this-5009372",
     "caProductLink": ""
   },
+  "Brick-Built Bluey Family": {
+    "mids": [
+      13923
+    ],
+    "setNumber": "",
+    "theme": "",
+    "year": -1,
+    "usdPrice": 69.99,
+    "cadPrice": 0,
+    "pieceCount": -1,
+    "description": "A Bluey family figure pack to build, play with and display",
+    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt74fd26d8a690662f/blt58eeee8d68bc4bb4-11217_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
+    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392316251811893346066742&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fbrick-built-bluey-family-11217",
+    "caProductLink": ""
+  },
   "Brick-Built Star Wars Logo": {
     "mids": [
       36166
@@ -1400,7 +1430,7 @@
   },
   "Bumblebee Robot & Vehicle": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
@@ -1625,7 +1655,7 @@
   },
   "Chicken Farm": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -1954,6 +1984,21 @@
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt3da6ad460ae8c768/blt66406eb0e5124faa-11514_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392312035318664378401455&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fcosmos-flowers-11514",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666596890&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fcosmos-flowers-11514"
+  },
+  "Costume Party with Unicorn & Fairy": {
+    "mids": [
+      36166
+    ],
+    "setNumber": "",
+    "theme": "",
+    "year": -1,
+    "usdPrice": 0,
+    "cadPrice": 49.99,
+    "pieceCount": -1,
+    "description": "A social-emotional toy for friendship role-play fun",
+    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltc4ae14396c13ffa2/42661_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
+    "usProductLink": "",
+    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666526867&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fcostume-party-with-unicorn-fairy-42661"
   },
   "Cozy Plants": {
     "mids": [
@@ -2404,21 +2449,6 @@
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt9ed8450ea64591dc/21357_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392316206981002560891153&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fdisney-pixar-luxo-jr-21357",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666530096&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fdisney-pixar-luxo-jr-21357"
-  },
-  "Display Case 8 - Black": {
-    "mids": [
-      36166
-    ],
-    "setNumber": "",
-    "theme": "",
-    "year": -1,
-    "usdPrice": 19.99,
-    "cadPrice": 22.99,
-    "pieceCount": -1,
-    "description": "Give LEGO® fans a showcase for their minifigure collection",
-    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt4a91b9019b5c6b16/5006152.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139234593600137020420087&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fdisplay-case-8-black-5006152",
-    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666326519&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fdisplay-case-8-black-5006152"
   },
   "Dobby the Free Elf": {
     "mids": [
@@ -3096,6 +3126,21 @@
     "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666654938&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Ff1-pit-wall-williams-aston-martin-f1-race-cars-60527"
   },
+  "F1 Race Week Calendar 2027": {
+    "mids": [
+      36166
+    ],
+    "setNumber": "",
+    "theme": "",
+    "year": -1,
+    "usdPrice": 0,
+    "cadPrice": 129.99,
+    "pieceCount": -1,
+    "description": "Build the Grand Prix™ schedule or an F1® Advent Calendar",
+    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltb49b4d305a22bece/blt9afc706ab57ba15b-43057_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
+    "usProductLink": "",
+    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666656639&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Ff1-race-week-calendar-2027-43057"
+  },
   "F1 Truck with RB20 & AMR24 F1 Cars": {
     "mids": [
       13923
@@ -3218,7 +3263,7 @@
   },
   "Ferrari 499P": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -3598,27 +3643,27 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 109.99,
+    "usdPrice": 0,
     "cadPrice": 139.99,
     "pieceCount": -1,
     "description": "Embrace your inner florist with a LEGO® flower arrangement",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt1e71e6f33218f354/10345_Prod.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139231671874644771275829&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fflower-arrangement-10345",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666530070&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fflower-arrangement-10345"
   },
   "Flower Wall": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 89.99,
+    "usdPrice": 0,
     "cadPrice": 129.99,
     "pieceCount": -1,
     "description": "Let creativity bloom with a LEGO® flower wall",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt6982d0b3c85ad628/11503_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139236631076602699460911&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fflower-wall-11503",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666589575&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fflower-wall-11503"
   },
   "Flowering Cactus": {
@@ -3774,17 +3819,17 @@
   },
   "Frozen Creative Box with Elsa and Olaf": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 0,
+    "usdPrice": 19.99,
     "cadPrice": 27.99,
     "pieceCount": -1,
     "description": "Frozen brick box for limitless creative free-building play",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltf03ea3cd1c79de7d/blteed6450f808f83fc-10462_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "",
+    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139232531871431442700142&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Ffrozen-creative-box-with-elsa-and-olaf-10462",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666585487&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Ffrozen-creative-box-with-elsa-and-olaf-10462"
   },
   "Fun Every Day 2025 Daily Calendar": {
@@ -4121,7 +4166,7 @@
   },
   "Gremlins Gizmo and Stripe Figures": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
@@ -4241,7 +4286,7 @@
   },
   "Hagrid & Harry's Privet Drive Escape": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
@@ -4418,21 +4463,6 @@
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt5e7ce981741c817c/42679_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139237491774716714099862&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fheartlake-city-bunny-hotel-42679",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666585583&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fheartlake-city-bunny-hotel-42679"
-  },
-  "Heartlake City Candy Store": {
-    "mids": [
-      36166
-    ],
-    "setNumber": "",
-    "theme": "",
-    "year": -1,
-    "usdPrice": 0,
-    "cadPrice": 39.99,
-    "pieceCount": -1,
-    "description": "Candy shop toy for kids",
-    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blte6e15d7bc21b3418/42649_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "",
-    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666526849&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fheartlake-city-sweet-shop-42649"
   },
   "Heartlake City Chocolate & Candy Store": {
     "mids": [
@@ -4901,7 +4931,7 @@
   },
   "Hydration Bottle - Red": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
@@ -5156,7 +5186,7 @@
   },
   "Jango Fett Helmet": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -5221,12 +5251,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 139.99,
+    "usdPrice": 0,
     "cadPrice": 179.99,
     "pieceCount": -1,
     "description": "Build Japanese cherry blossom wall art with LEGO® bricks",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt3f6cace2ff7687c6/31218_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139232989013188958929145&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fjapanese-cherry-blossom-landscape-31218",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666588562&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fjapanese-cherry-blossom-landscape-31218",
     "kennyHas": true
   },
@@ -5833,7 +5863,7 @@
   },
   "Light": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
@@ -5943,12 +5973,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 79.99,
+    "usdPrice": 0,
     "cadPrice": 99.99,
     "pieceCount": -1,
     "description": "Build a soccer icon with a collectible LEGO® Messi figure",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt71a2da536acd2460/blt4b2691e217fb0bc0-43015_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392312939307511527858353&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Flionel-messi-soccer-legend-43015",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666590602&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Flionel-messi-soccer-legend-43015"
   },
   "Lloyd vs. Ras Spinner Battle": {
@@ -6003,12 +6033,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 19.99,
+    "usdPrice": 0,
     "cadPrice": 24.99,
     "pieceCount": -1,
     "description": "Spark creative role play with a sword toy for kids",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt20a7b4c7e3d77f72/854311_Prod.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139231933399249468884712&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Flloyds-sword-with-sheath-854311",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666537581&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Flloyds-sword-with-sheath-854311"
   },
   "Lloyd's Titan Mech 15th Anniversary": {
@@ -6033,12 +6063,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 49.99,
+    "usdPrice": 0,
     "cadPrice": 69.99,
     "pieceCount": -1,
     "description": "Super Hero vehicle fun as Team Iron Man take on Loki",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt71dc5db905db3eb5/blta0abb3c51d6932a3-11211_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139237925011818522444643&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Floki-vs-team-iron-man-11211",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666590584&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Floki-vs-team-iron-man-11211"
   },
   "London Bus": {
@@ -6093,12 +6123,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 79.99,
+    "usdPrice": 0,
     "cadPrice": 99.99,
     "pieceCount": -1,
     "description": "Display a brick-built LEGO® version of the iconic LOVE sculpture",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt0949422483130cc5/31214_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392312344493062457847741&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Flove-31214",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666526223&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Flove-31214"
   },
   "Love Birds": {
@@ -6331,7 +6361,7 @@
   },
   "Mario Kart - Mario & Standard Kart": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -6434,21 +6464,6 @@
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392317746397176428638646&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fmasterbrand-sherpa-backed-throw-5009899",
     "caProductLink": ""
   },
-  "Mateo's Fire Chameleon": {
-    "mids": [
-      13923
-    ],
-    "setNumber": "",
-    "theme": "",
-    "year": -1,
-    "usdPrice": 54.99,
-    "cadPrice": 0,
-    "pieceCount": -1,
-    "description": "Spark imaginative play with a fantasy chameleon toy for kids",
-    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt098353f01dc57b9e/71492_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139238075187934322307490&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fmateos-fire-chameleon-71492",
-    "caProductLink": ""
-  },
   "Mateo's Spray Paint Truck": {
     "mids": [
       13923
@@ -6541,7 +6556,7 @@
   },
   "McLaren MCL39 F1 Car": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -6571,17 +6586,17 @@
   },
   "McLaren P1": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 449.99,
+    "usdPrice": 0,
     "cadPrice": 589.99,
     "pieceCount": -1,
     "description": "Build your own race car",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt519dac201a3dd4c1/42172.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392312055503399293584934&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fmclaren-p1-42172",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666471559&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fmclaren-p1-42172"
   },
   "McLaren W1": {
@@ -6601,17 +6616,17 @@
   },
   "Mech Battle: Spider-Man vs. Doc Ock": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 29.99,
+    "usdPrice": 0,
     "cadPrice": 39.99,
     "pieceCount": -1,
     "description": "Super Hero building toy with 2 mechs for fans of Spider-Man",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt998df642757b7cdf/76338_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392311572482262659004408&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fmech-battle-spider-man-vs-doc-ock-76338",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666588667&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fmech-battle-spider-man-vs-doc-ock-76338"
   },
   "Mecha Super Robot": {
@@ -6901,17 +6916,17 @@
   },
   "Mini Orchid": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 29.99,
+    "usdPrice": 0,
     "cadPrice": 39.99,
     "pieceCount": -1,
     "description": "Plant creativity with a gorgeous LEGO® flower",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltade30768c791af76/10343_Prod.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392316119843095790560010&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fmini-orchid-10343",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666526161&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fmini-orchid-10343",
     "kennyHas": true
   },
@@ -6929,21 +6944,6 @@
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltf2f739eed7b014c6/9781797240329.jpg?format=jpg&fit=bounds&quality=80",
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139235788174673921541090&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fminifigure-a-day-2027-daily-calendar-5010366",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666651522&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fminifigure-a-day-2027-daily-calendar-5010366"
-  },
-  "Minifigure Display Case 16 (8 knob) Blue": {
-    "mids": [
-      13923
-    ],
-    "setNumber": "",
-    "theme": "",
-    "year": -1,
-    "usdPrice": 34.99,
-    "cadPrice": 0,
-    "pieceCount": -1,
-    "description": "",
-    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltcb25b9795c322d50/5006155.jpg?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392312956568543777279394&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fminifigure-display-case-16-8-knob-blue-5006155",
-    "caProductLink": ""
   },
   "Minifigure Factory": {
     "mids": [
@@ -6977,7 +6977,7 @@
   },
   "Minifigures: 100 Collectible Postcards": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -7007,7 +7007,7 @@
   },
   "Monkey King Ultra Mech": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
@@ -7112,7 +7112,7 @@
   },
   "Monster Jam Sparkle Smash Pull-Back": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -7292,33 +7292,18 @@
   },
   "Nature Glamping Cabin": {
     "mids": [
-      13923
-    ],
-    "setNumber": "",
-    "theme": "",
-    "year": -1,
-    "usdPrice": 24.99,
-    "cadPrice": 34.99,
-    "pieceCount": -1,
-    "description": "Dollhouse camping set for glamping fun",
-    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt9ea26b901bf70322/blt2a34d544bec8e03d-42682_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139238411354192195103407&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fnature-glamping-cabin-42682",
-    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666585590&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnature-glamping-cabin-42682"
-  },
-  "Nether & End Portal Journey": {
-    "mids": [
       36166
     ],
     "setNumber": "",
     "theme": "",
     "year": -1,
     "usdPrice": 0,
-    "cadPrice": 19.99,
+    "cadPrice": 34.99,
     "pieceCount": -1,
-    "description": "LEGO® Minecraft® gaming through the Nether and End portals",
-    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt9f4699bef95fc0c9/21584_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
+    "description": "Dollhouse camping set for glamping fun",
+    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt9ea26b901bf70322/blt2a34d544bec8e03d-42682_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
     "usProductLink": "",
-    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666585521&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnether-end-portal-journey-21584"
+    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666585590&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnature-glamping-cabin-42682"
   },
   "Nevermore Academy": {
     "mids": [
@@ -7440,21 +7425,6 @@
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139235642177073570680673&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fnike-dunk-x-lego-set-43008",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666529102&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnike-dunk-x-lego-set-43008"
   },
-  "Nike Slam Dunk": {
-    "mids": [
-      36166
-    ],
-    "setNumber": "",
-    "theme": "",
-    "year": -1,
-    "usdPrice": 0,
-    "cadPrice": 89.99,
-    "pieceCount": -1,
-    "description": "Build an epic slam dunk with a LEGO® Nike set",
-    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltf90fa1699f3d1227/43010_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "",
-    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666529106&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnike-slam-dunk-43010"
-  },
   "Nike x LEGO Collection Big Kids' Aero-FIT Shorts": {
     "mids": [
       36166
@@ -7482,7 +7452,7 @@
     "pieceCount": -1,
     "description": "Play in style with the Nike x LEGO® Aero-FIT Soccer Jersey",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltc2b01f40ecacb0ef/5010085.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392312274696703485661929&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fnike-x-lego-collection-big-kids-aero-fit-soccer-jersey-5010085",
+    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139236771721243955916431&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fnike-x-lego-collection-big-kids-aero-fit-soccer-jersey-5010083",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666633312&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnike-x-lego-collection-big-kids-aero-fit-soccer-jersey-5010085"
   },
   "Nike x LEGO Collection Big Kids' Hat": {
@@ -7513,7 +7483,7 @@
     "description": "Get cozy and comfy with this Nike x LEGO® Hoodie",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltb2e57149a5188e15/5010253.png?format=jpg&fit=bounds&quality=80",
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139238492932489591354687&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fnike-x-lego-collection-big-kids-hoodie-black-5010253",
-    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666647516&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnike-x-lego-collection-big-kids-hoodie-black-5010253"
+    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666647517&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnike-x-lego-collection-big-kids-hoodie-black-5010253"
   },
   "Nike x LEGO Collection Big Kids' Hoodie - Lime Green": {
     "mids": [
@@ -7543,7 +7513,7 @@
     "description": "Get cozy and comfy with this Nike x LEGO® Hoodie",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltabc1392d3b6ae36a/5010254.png?format=jpg&fit=bounds&quality=80",
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392313014777033596520239&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fnike-x-lego-collection-big-kids-hoodie-white-5010254",
-    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666647523&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnike-x-lego-collection-big-kids-hoodie-white-5010254"
+    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666647519&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnike-x-lego-collection-big-kids-hoodie-white-5010254"
   },
   "Nike x LEGO Collection Big Kids' Jacket": {
     "mids": [
@@ -7605,21 +7575,6 @@
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139232921200536346048382&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fnike-x-lego-collection-everyday-essentials-crew-socks-5010257",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666647535&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnike-x-lego-collection-everyday-essentials-crew-socks-5010257"
   },
-  "Nike x LEGO Collection Soccer Ball": {
-    "mids": [
-      36166
-    ],
-    "setNumber": "",
-    "theme": "",
-    "year": -1,
-    "usdPrice": 42,
-    "cadPrice": 50,
-    "pieceCount": -1,
-    "description": "Build your legend with this Nike x LEGO® Soccer Ball",
-    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltd6ca764dfa653355/IM2524-739_472383822_D_A_4X5.PNG?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139231498840769747418840&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fnike-x-lego-collection-soccer-ball-5010262",
-    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666647545&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnike-x-lego-collection-soccer-ball-5010262"
-  },
   "Nike x LEGO Collection Waistpack": {
     "mids": [
       36166
@@ -7637,17 +7592,17 @@
   },
   "Nine-Headed Beast": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 99.99,
+    "usdPrice": 0,
     "cadPrice": 129.99,
     "pieceCount": -1,
     "description": "LEGO® Monkie Kid™ set with a fun monster action figure",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltfe879eab65f284cd/80056.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139233183676813290469594&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fnine-headed-beast-80056",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666470574&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fnine-headed-beast-80056"
   },
   "Ninja Character Display 15th Anniversary": {
@@ -7697,7 +7652,7 @@
   },
   "NINJAGO Adults Classic Clog": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
@@ -7707,8 +7662,8 @@
     "pieceCount": -1,
     "description": "Step out in style with these NINJAGO® clogs",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blte29cd72db6c70ddc/213553_90H_ALT110.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392316932248521520624410&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fninjago-adults-classic-clog-5010450",
-    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666662973&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fninjago-adults-classic-clog-5010450"
+    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139232197571927812215617&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fninjago-adults-classic-clog-5010450",
+    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666662975&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fninjago-adults-classic-clog-5010450"
   },
   "NINJAGO City Workshops": {
     "mids": [
@@ -7907,17 +7862,17 @@
   },
   "Olivia Rodrigo's Concert Moon": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 49.99,
+    "usdPrice": 0,
     "cadPrice": 69.99,
     "pieceCount": -1,
     "description": "Recreate a fun concert moment with this Olivia Rodrigo set",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt8a7b8521ea5b18b0/blt7fcb58180a9fcf6d-43029_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139231830403026105835158&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Folivia-rodrigos-concert-moon-43029",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666590628&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Folivia-rodrigos-concert-moon-43029"
   },
   "Olivia Rodrigo's Dual Guitar": {
@@ -7979,21 +7934,6 @@
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltca542b859ace5383/42206_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139234746282785423248348&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Foracle-red-bull-racing-rb20-f1-car-42206",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666526819&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Foracle-red-bull-racing-rb20-f1-car-42206"
-  },
-  "Oracle Red Bull Racing RB20 F1 Race Car": {
-    "mids": [
-      13923
-    ],
-    "setNumber": "",
-    "theme": "",
-    "year": -1,
-    "usdPrice": 26.99,
-    "cadPrice": 0,
-    "pieceCount": -1,
-    "description": "Build your own Red Bull Formula 1® race car",
-    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt8dac22afe99a2c70/77243_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392311902114190371688593&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Foracle-red-bull-racing-rb20-f1-race-car-77243",
-    "caProductLink": ""
   },
   "Oracle Red Bull Racing RB22 F1 Race Car": {
     "mids": [
@@ -8093,12 +8033,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 29.99,
+    "usdPrice": 0,
     "cadPrice": 42.99,
     "pieceCount": -1,
     "description": "LEGO® City passenger jet airplane toy",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt436ec5ec60929bcb/bltbf50b6ba2985828a-60492_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.13923217081892934855527&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fpassenger-jet-60492",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666585636&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fpassenger-jet-60492"
   },
   "Peanuts: Snoopy's Doghouse": {
@@ -8108,12 +8048,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 89.99,
+    "usdPrice": 0,
     "cadPrice": 129.99,
     "pieceCount": -1,
     "description": "Recreate classic Peanuts scenes with Snoopy and Woodstock",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt46208f9cf7697208/21368_Prod.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392318389986050814029062&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fpeanuts-snoopys-doghouse-21368",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666589583&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fpeanuts-snoopys-doghouse-21368"
   },
   "Peony Bouquet": {
@@ -8193,7 +8133,7 @@
   },
   "Pikachu and Poké Ball": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
@@ -8223,7 +8163,7 @@
   },
   "Pizza Truck": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
@@ -8499,12 +8439,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 0,
+    "usdPrice": 26.99,
     "cadPrice": 34.99,
     "pieceCount": -1,
     "description": "Stunning LEGO® Porsche 911 GT3 RS Super Car building set",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt830d24c0694e92f3/77239_Prod.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "",
+    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139233060257625195310841&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fporsche-911-gt3-rs-super-car-77239",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666526990&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fporsche-911-gt3-rs-super-car-77239"
   },
   "Pretty Pink Flower Bouquet": {
@@ -8703,21 +8643,6 @@
     "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666532580&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Frecord-player-with-flowers-31172"
   },
-  "Recreate Activity Cards: Castle": {
-    "mids": [
-      13923
-    ],
-    "setNumber": "",
-    "theme": "",
-    "year": -1,
-    "usdPrice": 9.99,
-    "cadPrice": 0,
-    "pieceCount": -1,
-    "description": "Cards to inspire endless creative building",
-    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltf53b755f6a74fbc5/5010358_Prod.jpg?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139238231112206783665839&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Frecreate-activity-cards-castle-5010358",
-    "caProductLink": ""
-  },
   "Retro Camera": {
     "mids": [
       13923
@@ -8825,7 +8750,7 @@
   },
   "Roses": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -8912,6 +8837,21 @@
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt444cdbc04b442ad8/blt370f99eb92b0b3d7-67002_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
     "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666654846&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fscarlet-spider-mech-vs-lasher-67002"
+  },
+  "School Day Build and Play Box": {
+    "mids": [
+      13923
+    ],
+    "setNumber": "",
+    "theme": "",
+    "year": -1,
+    "usdPrice": 12.99,
+    "cadPrice": 0,
+    "pieceCount": -1,
+    "description": "Enjoy hours of fun with this LEGO® school day box",
+    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt12a8f60b44a1f3b6/9780794454425.in01.jpg?format=jpg&fit=bounds&quality=80",
+    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.13923989473429927521497&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fschool-day-build-and-play-box-5010882",
+    "caProductLink": ""
   },
   "School with Rusty and Bluey": {
     "mids": [
@@ -9535,17 +9475,17 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 99.99,
+    "usdPrice": 0,
     "cadPrice": 139.99,
     "pieceCount": -1,
     "description": "Posable, brick-built Spider-Man figure for play and display",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt585a9a54e5181812/76346_Prod.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392311800824523412650631&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fspider-man-hero-figure-76346",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666588683&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fspider-man-hero-figure-76346"
   },
   "Spider-Man Prison Transport Chase": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
@@ -9981,7 +9921,7 @@
   },
   "Supply Llama & Fishstick Figures": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -10371,7 +10311,7 @@
   },
   "The LEGO Van": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -10661,12 +10601,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 59.99,
+    "usdPrice": 0,
     "cadPrice": 84.99,
     "pieceCount": -1,
     "description": "4 Minecraft® heroes vs. a big-mouthed Twisted Warden",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt8c5afa1ec57e2c9d/blt07b0920ae6cb373f-21591_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.13923411344766573502990&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fminecraft-21591-21591",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666585535&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fminecraft-21591-21591"
   },
   "The X-Files": {
@@ -10744,21 +10684,6 @@
     "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392314086318794248886782&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fthestral-family-76458",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666529433&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fthestral-family-76458"
   },
-  "Tiger Shark Tank": {
-    "mids": [
-      36166
-    ],
-    "setNumber": "",
-    "theme": "",
-    "year": -1,
-    "usdPrice": 0,
-    "cadPrice": 179.99,
-    "pieceCount": -1,
-    "description": "Embark on an adventure with a 2-in-1 tiger shark tank toy",
-    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt8705672dafa0cdd8/71515_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "",
-    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666588606&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Ftiger-shark-tank-71515"
-  },
   "Time Machine from Back to the Future": {
     "mids": [
       36166
@@ -10811,12 +10736,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 0,
+    "usdPrice": 17.99,
     "cadPrice": 24.99,
     "pieceCount": -1,
     "description": "Savor a deliciously detailed LEGO® Fortnite® building kit",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt0f8fc8680efd43b1/bltd99cbf541cfb8a9f-77079_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "",
+    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392317132066660472889325&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Ftomatohead-77079",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666588726&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Ftomatohead-77079"
   },
   "Tony Tony Chopper": {
@@ -10954,6 +10879,21 @@
     "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666530082&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Ftransformers-soundwave-10358"
   },
+  "Trevi Fountain": {
+    "mids": [
+      36166
+    ],
+    "setNumber": "",
+    "theme": "",
+    "year": -1,
+    "usdPrice": 0,
+    "cadPrice": 209.99,
+    "pieceCount": -1,
+    "description": "LEGO® model of a famous Rome landmark - the Trevi Fountain",
+    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltda5fbafc5a35fa4c/21062_Prod.png?format=jpg&fit=bounds&quality=80",
+    "usProductLink": "",
+    "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666526219&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Ftrevi-fountain-21062"
+  },
   "Tudor Corner": {
     "mids": [
       36166
@@ -11044,6 +10984,21 @@
     "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666654622&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Ftwirling-olaf-bruni-43309"
   },
+  "Ultra Dragon Battle": {
+    "mids": [
+      13923
+    ],
+    "setNumber": "",
+    "theme": "",
+    "year": -1,
+    "usdPrice": 199.99,
+    "cadPrice": 0,
+    "pieceCount": -1,
+    "description": "LEGO® NINJAGO® dragon building set with 4 minifigures",
+    "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltb895347975e9b56e/blt6c6d8825f3ae31df-71872_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
+    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392313466768579543763848&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fultra-dragon-battle-71872",
+    "caProductLink": ""
+  },
   "Ultron vs. Iron Man": {
     "mids": [
       36166
@@ -11061,17 +11016,17 @@
   },
   "Underwater Adventure": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 29.99,
+    "usdPrice": 0,
     "cadPrice": 42.99,
     "pieceCount": -1,
     "description": "Steve explores the ocean and battles hostile, undersea mobs",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt5242f63c19e4461e/blt4485ac4ee42de2d9-21598_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139234740983092980232659&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Funderwater-adventure-21598",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666590479&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Funderwater-adventure-21598"
   },
   "Unicorn Cake Delivery Car": {
@@ -11106,7 +11061,7 @@
   },
   "Up-Scaled Blue Astronaut Minifigure": {
     "mids": [
-      36166
+      13923
     ],
     "setNumber": "",
     "theme": "",
@@ -11211,7 +11166,7 @@
   },
   "Up-Scaled Santa Minifigure": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
@@ -11322,12 +11277,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 49.99,
+    "usdPrice": 0,
     "cadPrice": 69.99,
     "pieceCount": -1,
     "description": "Collectible LEGO® ǀ Marvel Venom building set for adults",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/bltb674b6453839837d/76356_Prod.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139231963508795788795584&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fvenom-bust-76356",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666590368&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fvenom-bust-76356"
   },
   "Venusaur, Charizard and Blastoise": {
@@ -11694,17 +11649,17 @@
   },
   "Yellow Backhoe Loader": {
     "mids": [
-      13923
+      36166
     ],
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 29.99,
+    "usdPrice": 0,
     "cadPrice": 42.99,
     "pieceCount": -1,
     "description": "LEGO® City backhoe loader vehicle toy building set",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blt2408ad6c4abbfd33/blta311a6424f975f77-60480_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.139236334949796047870570&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fyellow-backhoe-loader-60480",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666585626&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fyellow-backhoe-loader-60480"
   },
   "Yellow Motorcycle": {
@@ -11834,12 +11789,12 @@
     "setNumber": "",
     "theme": "",
     "year": -1,
-    "usdPrice": 39.99,
+    "usdPrice": 0,
     "cadPrice": 54.99,
     "pieceCount": -1,
     "description": "LEGO® NINJAGO® dragon building set with 4 minifigures",
     "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blteac3d788f48cb9e3/bltbab122df6a279d95-71865_Prod_en-gb.png?format=jpg&fit=bounds&quality=80",
-    "usProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1606623.1392310876192372131680665&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-us%2Fproduct%2Fzanes-ice-dragon-battle-71865",
+    "usProductLink": "",
     "caProductLink": "https://click.linksynergy.com/link?id=q6G0yoAN6jI&offerid=1542570.361666585688&type=15&murl=https%3A%2F%2Fwww.lego.com%2Fen-ca%2Fproduct%2Fzanes-ice-dragon-battle-71865"
   },
   "Zane's Transforming Mech": {
